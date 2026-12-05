@@ -1,0 +1,11 @@
+{
+  "title": "Zyrel Suello — Project Developer",
+  "description": "A personal portfolio showcases Zyrel’s experience, projects, skills, and background, helping prospective clients and employers explore work and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
